@@ -1,18 +1,28 @@
-Group 9_XHAW5112_POE_Empowering the Nation_APPLICATION Visual studio Code- All code for he APP
+A multi-page website for a fictional course-offering business,built to a brief set by my instituiton and rebuilt as a cross-platform mobile app.
 
-GROUP-9 MEMBERS:
+Business: Empowering the Nation
 
-1. ST10434181- Cassidy Bekker (Team leader).
-
-2. ST10441408- Lerato (Vicky) Phiri.
-
-3. ST10443365- Tristan Hoskins.
-
-4. ST10437204- Li-Caylor Christians.
-
-5. ST10456060- Mivuyo Kewpile.
+Group members:
+1. Tristan Hoskins
+2.Cassidy Bekker
+3. Lerato Phiri.
+4. Li-Caylor Christians
+5. Mivuyo Kewpile.
   
 WALKTHROUGH DEMO LINK: https://youtu.be/i43W0Y9bmtU (view in HD)
+
+This app is the mobile version of our course business website. The website was built with HTML, CSS and JavaScript, and we rebuilt it with React Native and Typescript so that one codebase runs on both Android and iOS.
+
+How the website was rebuilt into an app:
+- Each page of the website became its own screen in the app.
+- Navigation: the website's menu links were replaced with stack-based navigation, so users move between screens and go back with the back button.
+- HTML became native components and clickable elements became `TouchableOpacity`, so the app uses native mobile controls instead of a web page in a browser.
+- CSS became React Native styles
+- TypeScript was used for typing, which catches mistakes before the app runs.
+
+My role in the team:
+-combine all mobile application code and create all 7 individual course pages for the app, create functionality for the application as well as its navigation.
+- I Assited majority in functionality, cross platform react native, fixing errors. Majority UI for Application
 
 INSTRUCTION REPORT
 1. To start, make your way to the GitHub repository using the link provided to you.  
