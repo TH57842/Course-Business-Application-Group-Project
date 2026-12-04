@@ -2,7 +2,13 @@
 A multi-page website for a fictional course-offering business,built to a brief set by my instituiton and rebuilt as a cross-platform mobile app.
 
 Business: Empowering the Nation
-GROUP MEMBERS included: Tristan Hoskins(me), Cassidy Bekker ,Lerato Phiri , Li-Caylor Christians and Mivuyo Kewpile.
+
+Group members included: 
+1.Tristan Hoskins(me)
+2.Cassidy Bekker 
+3.Lerato Phiri 
+4.Li-Caylor Christians
+5.Mivuyo Kewpile.
 
 My role in the team for the app was to combine all mobile application code and create all 7 individual course pages for the app, create functionality for the application as well as its navigation.
 -Assited majority in functionality, cross platform react native, fixing errors. Majority UI for Application
