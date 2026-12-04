@@ -4,7 +4,7 @@ Business: Empowering the Nation
 
 Group members:
 1. Tristan Hoskins
-2.Cassidy Bekker
+2. Cassidy Bekker
 3. Lerato Phiri.
 4. Li-Caylor Christians
 5. Mivuyo Kewpile.
@@ -37,6 +37,14 @@ INSTRUCTION REPORT
 10. Once loaded you should be presented with the option to type ‘a’ where you able to connect your code to an emulator displaying the UI of the application, 
 11. Once the emulator has started a phone device will pop up from Android Studio, Displaying the application in full. 
 12. You can now fully explore Empowering the Nation’s Application using the navigation bar/links. Enjoy! 
+
+Screenshots:
+<img width="356" height="729" alt="app" src="https://github.com/user-attachments/assets/d9c694c2-297d-49ee-9c88-c4ccbef3d119" />
+<img width="353" height="757" alt="Screenshot 2026-12-04 155906" src="https://github.com/user-attachments/assets/8466edc9-5431-47f5-8e3b-5d87e85f5b62" />
+<img width="357" height="765" alt="Screenshot 2026-12-04 160034" src="https://github.com/user-attachments/assets/c31762e3-b8dd-460a-b9ff-ac89d38a875d" />
+<img width="350" height="765" alt="Screenshot 2026-12-04 160337" src="https://github.com/user-attachments/assets/d0411806-9570-4819-af28-613cd45335c3" />
+<img width="352" height="766" alt="Screenshot 2026-12-04 160846" src="https://github.com/user-attachments/assets/5a9768c1-b47a-433c-a675-21f99ede4a42" />
+
 
 
 
